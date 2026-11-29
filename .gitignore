@@ -8,3 +8,23 @@
 # Python
 __pycache__/
 *.pyc
+
+# KiCad personal state, locks, autosaves and backups
+*.kicad_prl
+*.lck
+~*.kicad_*
+_autosave-*
+*-backups/
+*.bak
+
+# Local manufacturing plugin database
+**/jlcpcb/project.db
+
+# Python virtual environments
+.venv/
+venv/
+.pytest_cache/
+
+# Operating system metadata
+Thumbs.db
+.DS_Store
